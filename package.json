@@ -1,0 +1,37 @@
+{
+  "name": "credcheck",
+  "version": "1.0.0",
+  "description": "CredCheck - A full-stack fake news detection application using ML",
+  "main": "backend/src/index.js",
+  "scripts": {
+    "start": "cd backend && node src/index.js",
+    "dev": "cd backend && nodemon src/index.js",
+    "test": "cd backend && jest --coverage",
+    "test:watch": "cd backend && jest --watch",
+    "seed": "node backend/scripts/seed.js",
+    "frontend:install": "cd frontend && npm install",
+    "frontend:start": "cd frontend && npm start",
+    "frontend:build": "cd frontend && npm run build",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up",
+    "docker:down": "docker-compose down"
+  },
+  "keywords": ["fake news detection", "ml", "credibility", "full-stack"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.18.0"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "nodemon": "^3.1.13",
+    "supertest": "^7.2.2"
+  }
+}
